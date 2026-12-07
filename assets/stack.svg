@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="100%" role="img" aria-label="Tech Stack Matrix: Backend (Python, Django, DRF, PHP, Laravel), Data &amp; Queues (PostgreSQL, MySQL, SQLite, D1, Redis, KV, Celery), Realtime &amp; Edge (Django Channels, WebSockets, Cloudflare Workers, Cron, GitHub Actions), Frontend (TypeScript, React, Next.js, Vite, Tailwind CSS, HTML Canvas)">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="100%" stop-color="#0f1523"/>
+    </linearGradient>
+    <pattern id="stackScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+    }
+    .hdr { font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .item { font-size: 12.5px; fill: #cbd5e1; }
+    .sub { font-size: 10.5px; fill: #64748b; }
+
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .led1 { animation: pulseLed 2.1s ease-in-out infinite; }
+    .led2 { animation: pulseLed 2.1s ease-in-out 0.5s infinite; }
+    .led3 { animation: pulseLed 2.1s ease-in-out 1.0s infinite; }
+    .led4 { animation: pulseLed 2.1s ease-in-out 1.5s infinite; }
+  </style>
+
+  <!-- Outer Monitor -->
+  <rect x="2" y="2" width="836" height="228" rx="10" fill="url(#panelBg)" stroke="#1e2d44" stroke-width="1.5"/>
+
+  <!-- Top Telemetry Header -->
+  <rect x="2" y="2" width="836" height="28" rx="10" fill="#131b2a"/>
+  <rect x="2" y="20" width="836" height="10" fill="#131b2a"/>
+  <line x1="2" y1="30" x2="838" y2="30" stroke="#223049" stroke-width="1"/>
+  <text x="18" y="20" font-size="11.5" class="mono" fill="#00ff9d" font-weight="700">SYS.TECH_MATRIX // RUNTIME_CAPABILITIES</text>
+  <text x="822" y="20" text-anchor="end" font-size="11" class="mono" fill="#7c8da6">[4 MODULES LOADED]</text>
+
+  <!-- Column 1: CORE BACKEND -->
+  <g transform="translate(16, 44)">
+    <rect x="0" y="0" width="192" height="148" rx="7" fill="#0b111c" stroke="#00ff9d" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="14" cy="17" r="3.5" fill="#00ff9d" class="led1"/>
+    <text x="25" y="21" class="mono hdr" fill="#00ff9d">CORE BACKEND</text>
+    <line x1="10" y1="31" x2="182" y2="31" stroke="#1a2638" stroke-width="1"/>
+    <text x="14" y="52" class="mono item">▸ Python</text>
+    <text x="14" y="72" class="mono item">▸ Django &amp; DRF</text>
+    <text x="14" y="92" class="mono item">▸ PHP / Laravel</text>
+    <text x="14" y="112" class="mono item">▸ REST API Design</text>
+    <text x="14" y="132" class="mono item">▸ Auth &amp; RBAC</text>
+  </g>
+
+  <!-- Column 2: DATA & QUEUES -->
+  <g transform="translate(221, 44)">
+    <rect x="0" y="0" width="192" height="148" rx="7" fill="#0b111c" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="14" cy="17" r="3.5" fill="#00e5ff" class="led2"/>
+    <text x="25" y="21" class="mono hdr" fill="#00e5ff">DATA &amp; QUEUES</text>
+    <line x1="10" y1="31" x2="182" y2="31" stroke="#1a2638" stroke-width="1"/>
+    <text x="14" y="52" class="mono item">▸ PostgreSQL / MySQL</text>
+    <text x="14" y="72" class="mono item">▸ SQLite / Edge D1</text>
+    <text x="14" y="92" class="mono item">▸ Redis &amp; Edge KV</text>
+    <text x="14" y="112" class="mono item">▸ Celery Workers</text>
+    <text x="14" y="132" class="mono item">▸ ORM &amp; Caching</text>
+  </g>
+
+  <!-- Column 3: REALTIME & EDGE -->
+  <g transform="translate(426, 44)">
+    <rect x="0" y="0" width="192" height="148" rx="7" fill="#0b111c" stroke="#ffb84d" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="14" cy="17" r="3.5" fill="#ffb84d" class="led3"/>
+    <text x="25" y="21" class="mono hdr" fill="#ffb84d">REALTIME &amp; EDGE</text>
+    <line x1="10" y1="31" x2="182" y2="31" stroke="#1a2638" stroke-width="1"/>
+    <text x="14" y="52" class="mono item">▸ Django Channels</text>
+    <text x="14" y="72" class="mono item">▸ WebSockets</text>
+    <text x="14" y="92" class="mono item">▸ Cloudflare Workers</text>
+    <text x="14" y="112" class="mono item">▸ Cron Triggers</text>
+    <text x="14" y="132" class="mono item">▸ GitHub Actions</text>
+  </g>
+
+  <!-- Column 4: FRONTEND & UI -->
+  <g transform="translate(631, 44)">
+    <rect x="0" y="0" width="192" height="148" rx="7" fill="#0b111c" stroke="#ff4da6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="14" cy="17" r="3.5" fill="#ff4da6" class="led4"/>
+    <text x="25" y="21" class="mono hdr" fill="#ff4da6">FRONTEND &amp; UI</text>
+    <line x1="10" y1="31" x2="182" y2="31" stroke="#1a2638" stroke-width="1"/>
+    <text x="14" y="52" class="mono item">▸ TypeScript / JS</text>
+    <text x="14" y="72" class="mono item">▸ React &amp; Next.js</text>
+    <text x="14" y="92" class="mono item">▸ Vite &amp; Tailwind</text>
+    <text x="14" y="112" class="mono item">▸ HTML5 Canvas</text>
+    <text x="14" y="132" class="mono item">▸ Persian / RTL UX</text>
+  </g>
+
+  <!-- Bottom Telemetry Bar with SMIL Pulse -->
+  <rect x="16" y="202" width="807" height="18" rx="4" fill="#0b111c" stroke="#1a2638" stroke-width="1"/>
+  <text x="26" y="214" class="mono sub">BUS: ERP_SYNC · PAYMENT_SANDBOX · TOTP_ADMIN · SPATIAL_GRID · RTL_I18N</text>
+  <rect x="650" y="207" width="160" height="8" rx="3" fill="#131f33"/>
+  <rect x="650" y="207" width="36" height="8" rx="3" fill="#00ff9d" opacity="0.85">
+    <animate attributeName="x" values="650;774;650" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="2" y="2" width="836" height="228" rx="10" fill="url(#stackScan)" pointer-events="none"/>
+</svg>

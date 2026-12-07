@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 52" width="100%" role="img" aria-label="Animated terminal prompt cycling through Arian Naseri's core engineering focus areas">
+  <defs>
+    <linearGradient id="promptBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090e17"/>
+      <stop offset="50%" stop-color="#0e1624"/>
+      <stop offset="100%" stop-color="#090e17"/>
+    </linearGradient>
+    <pattern id="promptScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes cycle1 {
+      0%, 22% { opacity: 1; transform: translateY(0); }
+      25%, 97% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cycle2 {
+      0%, 24% { opacity: 0; transform: translateY(6px); }
+      27%, 47% { opacity: 1; transform: translateY(0); }
+      50%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle3 {
+      0%, 49% { opacity: 0; transform: translateY(6px); }
+      52%, 72% { opacity: 1; transform: translateY(0); }
+      75%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle4 {
+      0%, 74% { opacity: 0; transform: translateY(6px); }
+      77%, 97% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+
+    .cur { animation: blink 0.9s step-end infinite; }
+    .msg1 { animation: cycle1 16s ease-in-out infinite; }
+    .msg2 { animation: cycle2 16s ease-in-out infinite; }
+    .msg3 { animation: cycle3 16s ease-in-out infinite; }
+    .msg4 { animation: cycle4 16s ease-in-out infinite; }
+  </style>
+
+  <rect x="2" y="2" width="836" height="48" rx="8" fill="url(#promptBg)" stroke="#1e2d44" stroke-width="1.5"/>
+
+  <text x="20" y="31" font-size="14" class="mono" fill="#00ff9d" font-weight="700">arian@api:~$</text>
+
+  <g class="msg1">
+    <text x="132" y="31" font-size="13.5" class="mono" fill="#e2e8f0">
+      <tspan fill="#00e5ff">./build</tspan> --focus="REST APIs, Auth &amp; Real-Time WebSockets"
+    </text>
+  </g>
+  <g class="msg2">
+    <text x="132" y="31" font-size="13.5" class="mono" fill="#e2e8f0">
+      <tspan fill="#ffb84d">python</tspan> manage.py runserver <tspan fill="#7c8da6"># Django · DRF · PostgreSQL · Redis</tspan>
+    </text>
+  </g>
+  <g class="msg3">
+    <text x="132" y="31" font-size="13.5" class="mono" fill="#e2e8f0">
+      <tspan fill="#ff4da6">wrangler</tspan> deploy <tspan fill="#7c8da6"># Cloudflare Workers · D1 · KV · Telegram Bots</tspan>
+    </text>
+  </g>
+  <g class="msg4">
+    <text x="132" y="31" font-size="13.5" class="mono" fill="#e2e8f0">
+      <tspan fill="#00ff9d">artisan</tspan> serve <tspan fill="#7c8da6"># Laravel · Next.js · TypeScript · RTL/Persian UI</tspan>
+    </text>
+  </g>
+
+  <rect x="810" y="18" width="8" height="16" fill="#00e5ff" class="cur"/>
+  <rect x="2" y="2" width="836" height="48" rx="8" fill="url(#promptScan)" pointer-events="none"/>
+</svg>
