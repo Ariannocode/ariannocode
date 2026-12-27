@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 142" width="432" height="142" role="img" aria-label="eye-fellow — Offline CPU-only Rust eye-tracking cursor">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  </style>
+  <g shape-rendering="crispEdges">
+    <rect x="4" y="4" width="426" height="136" fill="#05070C" />
+    <rect x="0" y="0" width="426" height="136" fill="#0D111A" stroke="#2D384F" stroke-width="2" />
+    <rect x="0" y="0" width="426" height="4" fill="#FFB000" />
+    <!-- Pixel Eye icon box -->
+    <rect x="18" y="20" width="32" height="32" fill="#171C28" stroke="#3A2E1B" stroke-width="2" />
+    <rect x="24" y="32" width="20" height="8" fill="#FFB000" />
+    <rect x="28" y="29" width="12" height="14" fill="#FFB000" />
+    <rect x="30" y="32" width="8" height="8" fill="#0D111A" />
+    <rect x="32" y="34" width="4" height="4" fill="#FFE082" />
+  </g>
+  <text x="62" y="35" class="mono" font-size="16" font-weight="800" fill="#F3F6FA">eye-fellow</text>
+  <text x="62" y="50" class="mono" font-size="10.5" fill="#93A1B8">DESKTOP · COMPUTER VISION</text>
+  <!-- Star badge -->
+  <rect x="358" y="20" width="50" height="22" fill="#171C28" stroke="#3A2E1B" stroke-width="1.5" />
+  <text x="383" y="35" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FFB000">★ 1</text>
+
+  <text x="18" y="76" class="sans" font-size="13" fill="#CBD5E1">Offline CPU-only eye-tracking mouse controller</text>
+  <text x="18" y="94" class="sans" font-size="13" fill="#CBD5E1">for Windows with a retro-pixel UI.</text>
+
+  <!-- Tech pills -->
+  <g shape-rendering="crispEdges">
+    <rect x="18" y="108" width="50" height="18" fill="#171C28" stroke="#3A2E1B" stroke-width="1" />
+    <rect x="74" y="108" width="50" height="18" fill="#171C28" stroke="#2A3244" stroke-width="1" />
+    <rect x="130" y="108" width="46" height="18" fill="#171C28" stroke="#2A3244" stroke-width="1" />
+  </g>
+  <text x="43" y="121" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFB000">RUST</text>
+  <text x="99" y="121" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#93A1B8">ONNX</text>
+  <text x="153" y="121" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#93A1B8">EGUI</text>
+  <text x="408" y="121" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#64748B">REPO ↗</text>
+</svg>
