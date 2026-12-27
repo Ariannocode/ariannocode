@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 34" width="142" height="34" role="img" aria-label="LinkedIn">
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="140" height="32" fill="#05070C" />
+    <rect x="0" y="0" width="140" height="30" fill="#171C28" stroke="#76E4F7" stroke-width="2" />
+    <rect x="0" y="0" width="32" height="30" fill="#76E4F7" />
+    <!-- Pixel 'in' icon -->
+    <rect x="8" y="9" width="3" height="3" fill="#0D111A" />
+    <rect x="8" y="14" width="3" height="8" fill="#0D111A" />
+    <rect x="14" y="14" width="3" height="8" fill="#0D111A" />
+    <rect x="17" y="14" width="5" height="3" fill="#0D111A" />
+    <rect x="21" y="16" width="3" height="6" fill="#0D111A" />
+  </g>
+  <text x="86" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F3F6FA" letter-spacing="0.8">LINKEDIN</text>
+</svg>
