@@ -2,11 +2,16 @@
   <img src="./assets/hero-pixel.svg" alt="Arian Naseri — Backend &amp; Systems Developer" width="100%" />
   <br /><br />
   <p>
-    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="28" /></a>
-    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="28" /></a>
-    <a href="https://t.me/your_fav_arian"><img src="./assets/btn-telegram.svg" alt="Telegram" height="28" /></a>
-    <a href="https://www.instagram.com/skinny.arian"><img src="./assets/btn-instagram.svg" alt="Instagram" height="28" /></a>
-    <a href="mailto:narian360@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="28" /></a>
+    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/"><img src="./assets/cta-portfolio.svg" alt="Enter Interactive Portfolio &amp; Bug Ninja Arcade" width="100%" /></a>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="32" /></a>
+    &nbsp;
+    <a href="https://t.me/your_fav_arian"><img src="./assets/btn-telegram.svg" alt="Telegram" height="32" /></a>
+    &nbsp;
+    <a href="https://www.instagram.com/skinny.arian"><img src="./assets/btn-instagram.svg" alt="Instagram" height="32" /></a>
+    &nbsp;
+    <a href="mailto:narian360@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="32" /></a>
   </p>
   <img src="./assets/hud-stats.svg" alt="GitHub Stats: 5 Public Repos, 6 Private Systems, 75 Stars, 236 Followers" width="100%" />
 </div>
