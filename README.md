@@ -1,19 +1,14 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Arian Naseri — Backend &amp; Systems Developer" width="100%" />
+  <img src="./assets/hero-pixel.svg" alt="Arian Naseri — Backend &amp; Systems Developer" width="100%" />
   <br /><br />
   <p>
-    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/">
-      <img src="https://img.shields.io/badge/▶%20PORTFOLIO-PLAY%20%26%20CV-68F2A5?style=flat-square&amp;labelColor=0D111A" alt="Live Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder">
-      <img src="https://img.shields.io/badge/IN-LINKEDIN-76E4F7?style=flat-square&amp;labelColor=0D111A" alt="LinkedIn" />
-    </a>
-    <a href="https://t.me/your_fav_arian">
-      <img src="https://img.shields.io/badge/TG-@your__fav__arian-FFB000?style=flat-square&amp;labelColor=0D111A" alt="Telegram" />
-    </a>
-    <a href="mailto:narian360@gmail.com">
-      <img src="https://img.shields.io/badge/✉-EMAIL-FF6B9D?style=flat-square&amp;labelColor=0D111A" alt="Email" />
-    </a>
+    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="34" /></a>
+    &nbsp;
+    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34" /></a>
+    &nbsp;
+    <a href="https://t.me/your_fav_arian"><img src="./assets/btn-telegram.svg" alt="Telegram" height="34" /></a>
+    &nbsp;
+    <a href="mailto:narian360@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="34" /></a>
   </p>
 </div>
 
