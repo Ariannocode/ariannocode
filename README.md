@@ -1,22 +1,27 @@
 <div align="center">
   <img src="./assets/hero.svg" alt="Arian Naseri — Backend &amp; Systems Developer" width="100%" />
-  <br />
+  <br /><br />
   <p>
-    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/"><b>Portfolio</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="https://t.me/your_fav_arian">Telegram</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:narian360@gmail.com">narian360@gmail.com</a>
+    <a href="https://arian-naseri-resume.barnamz-party.workers.dev/en/">
+      <img src="https://img.shields.io/badge/▶%20PORTFOLIO-PLAY%20%26%20CV-68F2A5?style=flat-square&amp;labelColor=0D111A" alt="Live Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/arian-naseri-fav-coder">
+      <img src="https://img.shields.io/badge/IN-LINKEDIN-76E4F7?style=flat-square&amp;labelColor=0D111A" alt="LinkedIn" />
+    </a>
+    <a href="https://t.me/your_fav_arian">
+      <img src="https://img.shields.io/badge/TG-@your__fav__arian-FFB000?style=flat-square&amp;labelColor=0D111A" alt="Telegram" />
+    </a>
+    <a href="mailto:narian360@gmail.com">
+      <img src="https://img.shields.io/badge/✉-EMAIL-FF6B9D?style=flat-square&amp;labelColor=0D111A" alt="Email" />
+    </a>
   </p>
 </div>
 
----
+<img src="./assets/pixel-divider.svg" alt="" width="100%" />
 
-I build fast, reliable software for real-world production pressure — from **Python/Django**, **Laravel**, and **Next.js/Payload CMS** platforms to zero-framework **Cloudflare Workers** at the edge and offline **Rust** systems tools. Computer Engineering student at Islamic Azad University (Shiraz).
+I build fast, resilient software for real-world production pressure — from **Python/Django**, **Laravel**, and **Next.js/Payload CMS** platforms to zero-framework **Cloudflare Workers** at the edge and offline **Rust** systems tools. Computer Engineering student at Islamic Azad University (Shiraz).
 
-### Open Source
+### `▸ OPEN SOURCE`
 
 | Project | Stack | About |
 | :--- | :--- | :--- |
@@ -25,7 +30,7 @@ I build fast, reliable software for real-world production pressure — from **Py
 | [**easy_computer**](https://github.com/Ariannocode/easy_computer) | `HTML` `RTL` | Interactive Persian web course explaining core CS & software concepts. |
 | [**resume**](https://github.com/Ariannocode/resume) | `React` `Vite` `Tailwind` | Interactive portfolio with visual server & AI algorithm simulations. |
 
-### Private Systems
+### `▸ PRIVATE SYSTEMS`
 
 - **RustRay** — Battery-first bilingual proxy & VPN core with Windows (Tauri) and Android (Kotlin/JNI) UIs. `Rust` `Tokio`
 - **Yadak Shiraz** — Persian RTL auto spare parts storefront & CMS with Zarinpal payments and TOTP admin. `Next.js` `Payload CMS`
@@ -34,17 +39,19 @@ I build fast, reliable software for real-world production pressure — from **Py
 - **Barnamz Bot** — Serverless Telegram event & RSVP bot with Jalali dates, KV state & Cron jobs. `Python` `Workers`
 - **Smart NFC** — Digital business card SaaS with batch card activation, HTML isolation & analytics. `Django` `DRF`
 
-### Stack
+<img src="./assets/pixel-divider.svg" alt="" width="100%" />
 
-| | |
+### `▸ STACK`
+
+| Domain | Tools |
 | :--- | :--- |
 | **Backend** | `Python` `Django` `DRF` `PHP` `Laravel` `REST API` |
 | **Systems** | `Rust` `Tokio` `ONNX Runtime` `Win32` `egui` `Tauri` `Kotlin` |
 | **Data & Edge** | `PostgreSQL` `MySQL` `SQLite` `Redis` `Celery` `Cloudflare Workers` `D1` `KV` |
 | **Frontend & CMS** | `TypeScript` `Next.js` `React` `Payload CMS` `Tailwind CSS` `HTML5 Canvas` |
 
----
+<br />
 
 <div align="center">
-  <sub>Shiraz, Iran (UTC+03:30) · Open to backend &amp; systems collaboration</sub>
+  <sub><code>SHIRAZ, IRAN (UTC+03:30)</code> · Open to backend &amp; systems collaboration</sub>
 </div>
