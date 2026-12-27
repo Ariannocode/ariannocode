@@ -37,12 +37,9 @@ I build fast, resilient software for real-world production pressure — from **P
 
 ### `▸ STACK`
 
-| Domain | Tools |
-| :--- | :--- |
-| **Backend** | `Python` `Django` `DRF` `PHP` `Laravel` `REST API` |
-| **Systems** | `Rust` `Tokio` `ONNX Runtime` `Win32` `egui` `Tauri` `Kotlin` |
-| **Data & Edge** | `PostgreSQL` `MySQL` `SQLite` `Redis` `Celery` `Cloudflare Workers` `D1` `KV` |
-| **Frontend & CMS** | `TypeScript` `Next.js` `React` `Payload CMS` `Tailwind CSS` `HTML5 Canvas` |
+<p align="center">
+  <img src="./assets/stack-pixel.svg" alt="Tech Stack: Backend, Systems, Data &amp; Edge, Frontend &amp; CMS" width="100%" />
+</p>
 
 <br />
 
