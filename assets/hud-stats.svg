@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 58" width="100%" height="58" role="img" aria-label="GitHub Stats: 5 Public Repos, 6 Private Systems, 75 Stars, 236 Followers">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
+  </style>
+  <g shape-rendering="crispEdges">
+    <!-- Shadow -->
+    <rect x="4" y="4" width="876" height="52" fill="#05070C" />
+    <!-- Outer frame -->
+    <rect x="0" y="0" width="876" height="52" fill="#0D111A" stroke="#2D384F" stroke-width="2" />
+    <!-- Top thin highlight segments -->
+    <rect x="0" y="0" width="219" height="3" fill="#68F2A5" />
+    <rect x="219" y="0" width="219" height="3" fill="#76E4F7" />
+    <rect x="438" y="0" width="219" height="3" fill="#FFB000" />
+    <rect x="657" y="0" width="219" height="3" fill="#FF6B9D" />
+    <!-- Vertical dividers -->
+    <rect x="219" y="10" width="2" height="32" fill="#1E2738" />
+    <rect x="438" y="10" width="2" height="32" fill="#1E2738" />
+    <rect x="657" y="10" width="2" height="32" fill="#1E2738" />
+  </g>
+
+  <!-- PUBLIC -->
+  <text x="26" y="31" class="mono" font-size="11.5" font-weight="700" fill="#64748B">PUBLIC</text>
+  <text x="194" y="33" text-anchor="end" class="mono" font-size="20" font-weight="800" fill="#68F2A5">05</text>
+
+  <!-- PRIVATE -->
+  <text x="245" y="31" class="mono" font-size="11.5" font-weight="700" fill="#64748B">PRIVATE</text>
+  <text x="413" y="33" text-anchor="end" class="mono" font-size="20" font-weight="800" fill="#76E4F7">06</text>
+
+  <!-- STARS -->
+  <text x="464" y="31" class="mono" font-size="11.5" font-weight="700" fill="#64748B">STARS</text>
+  <text x="632" y="33" text-anchor="end" class="mono" font-size="20" font-weight="800" fill="#FFB000">★ 75</text>
+
+  <!-- FOLLOWERS -->
+  <text x="683" y="31" class="mono" font-size="11.5" font-weight="700" fill="#64748B">FOLLOWERS</text>
+  <text x="850" y="33" text-anchor="end" class="mono" font-size="20" font-weight="800" fill="#FF6B9D">236</text>
+</svg>
