@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 34" width="142" height="34" role="img" aria-label="Telegram">
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="140" height="32" fill="#05070C" />
+    <rect x="0" y="0" width="140" height="30" fill="#171C28" stroke="#FFB000" stroke-width="2" />
+    <rect x="0" y="0" width="32" height="30" fill="#FFB000" />
+    <!-- Pixel paper plane -->
+    <rect x="20" y="9" width="4" height="3" fill="#0D111A" />
+    <rect x="14" y="11" width="9" height="3" fill="#0D111A" />
+    <rect x="8" y="14" width="14" height="3" fill="#0D111A" />
+    <rect x="12" y="17" width="8" height="3" fill="#0D111A" />
+    <rect x="14" y="20" width="4" height="3" fill="#0D111A" />
+  </g>
+  <text x="86" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F3F6FA" letter-spacing="0.8">TELEGRAM</text>
+</svg>
