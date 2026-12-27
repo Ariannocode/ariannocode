@@ -10,6 +10,7 @@
     &nbsp;
     <a href="mailto:narian360@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="34" /></a>
   </p>
+  <img src="./assets/hud-stats.svg" alt="GitHub Stats: 5 Public Repos, 6 Private Systems, 75 Stars, 236 Followers" width="100%" />
 </div>
 
 <img src="./assets/pixel-divider.svg" alt="" width="100%" />
@@ -18,21 +19,19 @@ I build fast, resilient software for real-world production pressure — from **P
 
 ### `▸ OPEN SOURCE`
 
-| Project | Stack | About |
-| :--- | :--- | :--- |
-| [**eye-fellow**](https://github.com/Ariannocode/eye-fellow) | `Rust` `ONNX` `egui` | Offline CPU-only eye-tracking mouse controller for Windows with a retro-pixel UI. |
-| [**resume-mini-game**](https://github.com/Ariannocode/resume-mini-game) · [Live](https://arian-naseri-resume.barnamz-party.workers.dev/en/) | `JS` `Canvas` `Workers` | Bilingual (EN/FA) pixel-art portfolio & Bug Ninja arcade game in ~64 KB gzipped. |
-| [**easy_computer**](https://github.com/Ariannocode/easy_computer) | `HTML` `RTL` | Interactive Persian web course explaining core CS & software concepts. |
-| [**resume**](https://github.com/Ariannocode/resume) | `React` `Vite` `Tailwind` | Interactive portfolio with visual server & AI algorithm simulations. |
+<p align="center">
+  <a href="https://github.com/Ariannocode/eye-fellow"><img src="./assets/card-eye-fellow.svg" alt="eye-fellow" width="49%" /></a>
+  <a href="https://github.com/Ariannocode/resume-mini-game"><img src="./assets/card-bug-ninja.svg" alt="resume-mini-game" width="49%" /></a>
+  <br />
+  <a href="https://github.com/Ariannocode/easy_computer"><img src="./assets/card-easy-computer.svg" alt="easy_computer" width="49%" /></a>
+  <a href="https://github.com/Ariannocode/resume"><img src="./assets/card-resume.svg" alt="resume" width="49%" /></a>
+</p>
 
 ### `▸ PRIVATE SYSTEMS`
 
-- **RustRay** — Battery-first bilingual proxy & VPN core with Windows (Tauri) and Android (Kotlin/JNI) UIs. `Rust` `Tokio`
-- **Yadak Shiraz** — Persian RTL auto spare parts storefront & CMS with Zarinpal payments and TOTP admin. `Next.js` `Payload CMS`
-- **Bumbull** — Social discovery platform with spatial-grid filtering, Redis caching & WebSocket chat. `Django` `Redis`
-- **Aria Market** — Multi-role retail platform with ERP sync, courier routes & sandboxed payments. `Laravel` `Filament`
-- **Barnamz Bot** — Serverless Telegram event & RSVP bot with Jalali dates, KV state & Cron jobs. `Python` `Workers`
-- **Smart NFC** — Digital business card SaaS with batch card activation, HTML isolation & analytics. `Django` `DRF`
+<p align="center">
+  <img src="./assets/private-systems.svg" alt="Private Systems: RustRay, Yadak Shiraz, Bumbull, Aria Market, Barnamz Bot, Smart NFC" width="100%" />
+</p>
 
 <img src="./assets/pixel-divider.svg" alt="" width="100%" />
 
